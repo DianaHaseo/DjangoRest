@@ -56,6 +56,7 @@ INSTALLED_APPS = [
 
     # Сторонние приложения
     'rest_framework',
+    'django_filters',
 
     # Собственные приложения
     'users',
